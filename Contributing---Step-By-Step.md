@@ -13,6 +13,7 @@
 2. Install dependencies: `yarn install`
 3. Start storybook when building components: `yarn storybook` 
 4. Start the development server when building the main frontend: `yarn start`
+5. Do your modifications
 
 ## After
 1. Commit your changes (we prefer more, smaller commits): "(#issue number) Commit Message" ([Rules for a great commit message](https://gist.github.com/robertpainsi/b632364184e70900af4ab688decf6f53))
