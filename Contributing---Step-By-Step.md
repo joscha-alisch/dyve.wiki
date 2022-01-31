@@ -1,5 +1,3 @@
-# Your First Contribution - Step by Step
-
 ## Before
 1. Create or find an Issue you want to work on
 2. Fork the repository to your GitHub account and clone it to your local machine
