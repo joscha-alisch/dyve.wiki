@@ -1,1 +1,1 @@
-# Security
+We aim to fix security vulnerabilities with the highest priority for the last 3 major versions. Refer to [SECURITY.md](https://github.com/joscha-alisch/dyve/blob/main/SECURITY.md) on how to report vulnerabilities.
